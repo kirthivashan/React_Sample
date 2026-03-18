@@ -1,0 +1,10 @@
+.foot{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    height: 50px;
+    align-items: center;
+}
+

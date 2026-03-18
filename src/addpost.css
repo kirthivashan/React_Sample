@@ -1,0 +1,45 @@
+.a {
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 0 auto;
+
+}
+.addp {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 80%;
+}
+.ip{
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+
+.ip1{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+
+}
+.ip2{
+    color: red;
+}
+.btn{
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    background-color: cornflowerblue;
+    border-radius: 10px solid cornflowerblue;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: rgb(6, 105, 6);
+}
